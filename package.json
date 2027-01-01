@@ -1,0 +1,14 @@
+{
+  "name": "next-send-eval-repro",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "next start",
+    "start:no-eval": "node --disallow-code-generation-from-strings node_modules/next/dist/bin/next start"
+  },
+  "dependencies": {
+    "next": "16.6.0-canary.42",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
